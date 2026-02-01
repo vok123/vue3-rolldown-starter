@@ -1,0 +1,23 @@
+:root {
+  line-height: 1.5;
+  font-weight: 400;
+  font-size: 4px;
+
+  color-scheme: light dark;
+  color: #333;
+  background-color: #fff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 4rem;
+  margin: 0;
+}

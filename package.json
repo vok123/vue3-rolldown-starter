@@ -1,0 +1,49 @@
+{
+  "name": "vue3-rolldown-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A starter template for Vue 3 with Rolldown, UnoCSS, and TypeScript.",
+  "homepage": "https://github.com/vok123/vue3-rolldown-starter",
+  "license": "MIT",
+  "author": "vok123",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vok123/vue3-rolldown-starter.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "oxlint",
+    "fmt": "oxfmt"
+  },
+  "dependencies": {
+    "@unocss/reset": "^66.6.0",
+    "element-plus": "^2.13.2",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.27",
+    "vue-router": "^4.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@unocss/preset-mini": "^66.6.0",
+    "@unocss/preset-rem-to-px": "^66.6.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "oxfmt": "^0.27.0",
+    "oxlint": "^1.42.0",
+    "sass-embedded": "^1.97.3",
+    "typescript": "~5.9.3",
+    "unocss": "^66.6.0",
+    "unplugin-auto-import": "^21.0.0",
+    "unplugin-vue-components": "^31.0.0",
+    "unplugin-vue-router": "^0.19.2",
+    "vite": "npm:rolldown-vite@7.2.5",
+    "vite-plugin-oxlint": "^1.6.0",
+    "vue-tsc": "^3.1.4"
+  },
+  "overrides": {
+    "vite": "npm:rolldown-vite@7.2.5"
+  }
+}
