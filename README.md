@@ -9,6 +9,8 @@
 | **Routing**          | **Vue Router**      | ^4.6              | Standard routing with file-based generation support.             |
 | **UI Library**       | **Element Plus**    | ^2.13             | A comprehensive UI toolkit for enterprise applications.          |
 | **CSS Engine**       | **Unocss**          | ^66.6.0           | Latest high-performance utility-first CSS engine.                |
+| **Lint**             | **OxLint**          | ^1.42.0           | High-performance code linting.                                   |
+| **Format**           | **Oxfmt**           | ^0.27.0           | High-performance code formatting.                                |
 
 ## 3. Architectural Highlights
 
